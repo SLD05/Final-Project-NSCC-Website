@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadie's Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div id="desktopMenu">
+            <nav aria-label="Main navigation">
+                <a href="#hero">Home</a>
+                <a href="#mission">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="mobileMenu" aria-label="Mobile navigation">
+            <a href="#hero">Home</a>
+            <a href="#mission">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <div id="nameholder">
+                <h1>Sadie Davidson</h1>
+                <h2>IT Data Analytics Student</h2>
+                <a href="#contact" class="cta-button">Contact Me</a>
+            </div>
+        </section>
+        <section id="mission">
+            <h2>About Me &amp; My Mission</h2>
+            <p>
+                Hi there! My name is Sadie Davidson, and I am currently 19 years old. As of writing this, I am in the middle of my first semester starting the IT Data Analytics course at NSCC. I can sometimes be a straightforward person, and I like to get things done in an almost perfectionistic manner, and so I value both being thorough and also paying attention to detail, and I strive to complete my work to a high standard. I am currently in the process of developing my technical skills and learning how
+                technology can be used to solve problems. My overall goal is
+                to continue improving my knowledge and gain experience
+                in the IT field, specifically in data analytics.
+            </p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <p class="animation-instruction">Hover over the track to send a data packet!</p>
+            <div class="data-track" aria-label="Animated data packet demonstration">
+                <div class="data-packet"></div>
+            </div>
+            <div class="skills-container">
+                <div class="skill"><div class="skill-symbol">🛠️</div><h3>Computer Troubleshooting</h3><p>Identifying and solving common computer problems.</p></div>
+                <div class="skill"><div class="skill-symbol">🌐</div><h3>Networking</h3><p>Understanding network fundamentals and how devices communicate.</p></div>
+                <div class="skill"><div class="skill-symbol">🪟</div><h3>Windows Operating Systems</h3><p>Developing skills in Windows configuration and administration.</p></div>
+                <div class="skill"><div class="skill-symbol">💡</div><h3>Problem-solving</h3><p>Breaking down problems and working toward practical solutions.</p></div>
+                <div class="skill"><div class="skill-symbol">🐍</div><h3>Python Programming</h3><p>Learning to write programs and solve problems using Python.</p></div>
+                <div class="skill"><div class="skill-symbol">📊</div><h3>Data Analysis</h3><p>Learning to organize, interpret, and work with data.</p></div>
+                <div class="skill"><div class="skill-symbol">💻</div><h3>HTML &amp; CSS</h3><p>Creating and styling responsive websites.</p></div>
+                <div class="skill"><div class="skill-symbol">🗄️</div><h3>Database Management</h3><p>Learning to organize and manage information in databases.</p></div>
+            </div>
+        </section>
+        <section id="education">
+            <h2>Education &amp; Experience</h2>
+            <p>
+                I am currently in numerous courses at the Institute of Technology campus at NSCC, and for my first semester of my first year here doing IT data analytics, I have a Windows Administration course, Data Fundamentals, Web Development, Networking and Security, and also Logic and Programming.
+            </p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <p>Here are some general visual examples related to the areas I am currently learning and exploring.</p>
+            <div class="gallery">
+                <button class="gallery-item" data-full="gallery-network.svg" aria-label="Enlarge networking illustration">
+                    <img src="gallery-network.svg" alt="Illustration of a computer network">
+                    <span>Networking</span>
+                </button>
+                <button class="gallery-item" data-full="gallery-code.svg" aria-label="Enlarge programming illustration">
+                    <img src="gallery-code.svg" alt="Illustration of a code editor">
+                    <span>Programming</span>
+                </button>
+                <button class="gallery-item" data-full="gallery-data.svg" aria-label="Enlarge data analytics illustration">
+                    <img src="gallery-data.svg" alt="Illustration of a data analytics dashboard">
+                    <span>Data Analytics</span>
+                </button>
+            </div>
+            <p>
+                I am currently working on developing this website, alongside things such as working on tech checks to improve my Python coding skills, as well as learning how to create and configure a Windows 11 Virtual Machine.
+            </p>
+            <a class="cta-button resume-link" href="Sadie-Davidson-Resume.pdf" download>Download My Résumé</a>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>You can contact me by email:</p>
+            <a href="mailto:sadiedavidson05@gmail.com">Email Me</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Sadie Davidson</p>
+        <nav class="footer-menu" aria-label="Secondary navigation">
+            <a href="#projects">Gallery</a>
+            <a href="https://github.com/SLD05" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/sadie-davidson-596b51456/" target="_blank" rel="noopener">LinkedIn</a>
+        </nav>
+    </footer>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged gallery image">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close enlarged image">&times;</button>
+        <img id="lightboxImage" src="" alt="">
+        <p>Click the image or press Escape to close</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
